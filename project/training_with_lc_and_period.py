@@ -16,7 +16,7 @@ N_BINS = 100
 PHASE_WINDOW = 0.1
 
 repo = "nyu-planet-finders/kepler-raw-lightcurves"
-period_file = "kepid_periods.csv"
+period_file = "project/kepid_periods.csv"
 
 # Load the BLS period estimates: one period per kepid
 period_df = pd.read_csv(period_file)
