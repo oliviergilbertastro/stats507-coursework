@@ -1,3 +1,5 @@
 # stats507-coursework
 
-Data science course introducing **python** for the purpose of data analysis. This repository will be used to store past homeworks, notes about the course, the final project, and any other relevant information.
+Data science course project. The main research and work was done in ```kepler.ipynb```, except the model training, which was ran separately, and saved as ```.joblib``` files, which were then loaded in ```kepler.ipynb``` to continue the analysis.
+
+All files were ran on a local virtual environment (```.venv```) that I could not add to my github repository because of its size. I therefore included a ```requirements.txt``` listing all packages and their versions needed to reproduce the virtual environment used.
